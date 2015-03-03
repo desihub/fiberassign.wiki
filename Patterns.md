@@ -7,5 +7,5 @@ Id | Type
 5 | Fake QSO	
 6 | Fake LRG	
 
-Number of available tilefibers for a galaxy : ~ 7 +/- 3
-Number of available galaxies for a plate : ~ 25,700 +/- 600
+* Number of available tilefibers for a galaxy : ~ 7 +/- 3
+* Number of available galaxies for a plate : ~ 25,700 +/- 600
